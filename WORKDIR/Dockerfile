@@ -1,4 +1,5 @@
 FROM almalinux:9
 RUN cd /tmp
 RUN mkdir docker
-CMD ["sleep", "2000"]
+RUN echo "current direcotry: ${pwd}" 
+CMD ["sleep", "200"]
